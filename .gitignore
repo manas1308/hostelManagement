@@ -48,3 +48,5 @@ Thumbs.db
 #environment
 .envnode_modules/
 node_modules.zip
+node_modules/
+node_modules.zip
